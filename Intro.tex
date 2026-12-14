@@ -1,0 +1,56 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 
+%
+% Pre amble is the process before the actual code
+% [in begin and end]
+%
+% Percent sign starts comments.
+% packages are new libraries, ways to create symbols, plots, etc.
+%
+% True "Showing" Code is between the Begin[document] and end{Document}
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{article} 
+\usepackage{graphicx} % Required for inserting images
+\usepackage{amsmath}
+\title{I can put a title in \textbackslash title}
+\author{I put my name in author section}
+\date{Then Date Follows 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Sections are bigger}
+
+I can put plain text strings in my code to showcase them.
+\\Equations can be shown by placing them inside \verb|$Here$| 
+\\Centering the equation can be done with 2 \verb|$$Here$$|
+\\Certain Equations require: \verb|_, {}, \, []|
+
+Examples: 
+
+\begin{enumerate}
+    
+    \item 
+    Begin and end with enumerate or itemize in \verb|{}| can create lists.
+    $$ e = \lim_{x\to\infty} \left(1+\frac{1}{x}\right)^x$$
+    
+    \item
+    $$e^x = \sum_{n=0}^{\infty} \frac{x^n}{n!}$$
+    
+    \item
+    $$ e=2+\frac{1}{1+\frac{1}{2+\frac{2}{3+\frac{3}{4+\frac{4}{5+\ddots}}}}} $$
+    
+\end{enumerate}
+
+\section{Integrals, Derivatives}
+
+$$\int_a^b f(x) dx$$
+$$\iint f(x) dxdy$$
+$$\iiint f(x)dx dxdydz $$
+
+
+$$\vec{i} = [1,0,0]$$
+
+\end{document}
